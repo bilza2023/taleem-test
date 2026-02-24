@@ -1,0 +1,40 @@
+
+{
+  "name": "taleem-test",
+  "version": "1.0.0",
+  "description": "A deterministic, extensible test evaluation engine for structured assessments.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "vitest",
+    "test:run": "vitest run",
+    "coverage": "vitest run --coverage"
+  },
+  "keywords": [
+    "assessment",
+    "quiz",
+    "evaluation",
+    "test-engine",
+    "education",
+    "taleem"
+  ],
+  "author": "Bilal Tariq",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/taleem-test.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/taleem-test/issues"
+  },
+  "homepage": "https://github.com/your-username/taleem-test#readme",
+  "devDependencies": {
+    "vitest": "^4.0.18"
+  }
+}
